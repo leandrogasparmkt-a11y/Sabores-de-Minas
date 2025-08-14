@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sabores de Minas — Cardápio</title>
+  <meta name="description" content="Cardápio digital do Sabores de Minas: caldos, batatas recheadas, massas, nhoque e bebidas. Peça pelo WhatsApp." />
+  <meta property="og:title" content="Sabores de Minas — Cardápio" />
+  <meta property="og:description" content="Caldos, batatas recheadas, massas, nhoque e bebidas. Peça pelo WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#111111" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700;800&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ffffff; --fg:#111; --muted:#555; --brand:#C59D5F; --card:#faf8f4;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--bg);color:var(--fg);}
+    body{font-family:Montserrat,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,sans-serif;}
+    .wrapper{max-width:980px;margin:auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:56px;height:56px;border-radius:14px;background:radial-gradient(100% 100% at 30% 20%, #FFDFA8 0%, #F5C66A 40%, #C59D5F 100%);box-shadow:0 6px 24px rgba(0,0,0,.15)}
+    h1{font-family: "League Spartan", sans-serif; font-weight:800; letter-spacing:.5px; margin:0;font-size:clamp(28px,4.5vw,44px)}
+    .tag{color:var(--muted);font-size:14px;margin-top:2px}
+    .cta{
+      display:flex;gap:12px;align-items:center;flex-wrap:wrap
+    }
+    .btn{appearance:none;border:0;border-radius:14px;padding:14px 18px;font-weight:700;cursor:pointer}
+    .btn--zap{background:#25D366;color:#fff;display:inline-flex;gap:10px;align-items:center;box-shadow:0 8px 22px rgba(37,211,102,.25)}
+    .btn--link{background:var(--card);color:var(--fg);border:1px solid #e8e2d8}
+    .hero{background:linear-gradient(180deg,#fff, #fff8ef);border:1px solid #efe5d6;border-radius:24px;padding:18px 18px 0;margin:20px 0 28px;overflow:hidden}
+    .hero-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:10px;align-items:center}
+    .hero h2{font-family:"League Spartan";font-size:clamp(22px,3.5vw,32px);margin:6px 0}
+    .hero p{margin:0 0 12px;color:#6b624f}
+    .badge{display:inline-block;background:var(--brand);color:#fff;border-radius:999px;padding:6px 12px;font-weight:700;font-size:12px;letter-spacing:.3px}
+    .img-hero{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;box-shadow:0 12px 26px rgba(0,0,0,.15)}
+
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+    .card{grid-column:span 12;background:var(--card);border:1px solid #efe5d6;border-radius:22px;padding:18px 16px}
+    @media(min-width:800px){.card{grid-column:span 6}}
+    .card h3{font-family:"League Spartan";font-size:clamp(18px,2.2vw,24px);margin:0 0 6px;letter-spacing:.3px}
+    .item{display:grid;grid-template-columns:1fr auto;gap:10px;padding:10px 0;border-bottom:1px dashed #e9e0d2}
+    .item:last-child{border-bottom:0}
+    .item .name{font-weight:600}
+    .item .desc{color:var(--muted);font-size:12.5px;margin-top:3px}
+    .price{font-weight:700;white-space:nowrap}
+
+    .small{font-size:12px;color:var(--muted)}
+    footer{margin:28px 0 12px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .credit{opacity:.85}
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Sabores de Minas</h1>
+          <div class="tag">Sabor que aquece o coração</div>
+        </div>
+      </div>
+      <div class="cta">
+        <a class="btn btn--zap" href="https://wa.me/5533999999999" target="_blank" rel="noopener">
+          <span>Peça pelo WhatsApp</span>
+        </a>
+        <a class="btn btn--link" href="#combos">Ver promoções</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <span class="badge">Cardápio Digital</span>
+          <h2>Batatas recheadas, caldos e massas<br/>com aquele toque mineiro.</h2>
+          <p>Atualizamos preços e itens com frequência. Confira as opções abaixo e peça direto pelo WhatsApp.</p>
+          <p class="small">Fotos ilustrativas. Alguns itens possuem variações de tamanho.</p>
+        </div>
+        <img class="img-hero" alt="Batata recheada apetitosa" src="https://images.unsplash.com/photo-1604908176997-431dbe2a7c8a?q=80&w=1200&auto=format&fit=crop"/>
+      </div>
+    </section>
+
+    <main class="grid">
+      <!-- Batatas Recheadas -->
+      <article class="card" id="batatas">
+        <h3>🥔 Batatas Recheadas</h3>
+        <div class="item"><div><div class="name">Carne de Sol e Banana da Terra (500ml)</div></div><div class="price">R$ 34,00</div></div>
+        <div class="item"><div><div class="name">Carne de Sol Cremosa e 4 Queijos (500ml)</div></div><div class="price">R$ 32,00</div></div>
+        <div class="item"><div><div class="name">Strogonoff de Frango com 4 Queijos</div></div><div class="price">R$ 32,00</div></div>
+        <div class="item"><div><div class="name">Mista (Carne de Sol + Strogonoff) com 4 Queijos</div></div><div class="price">R$ 34,00</div></div>
+        <div class="item"><div><div class="name">Carne de Sol Cremosa e 4 Queijos (750ml)</div></div><div class="price">R$ 48,00</div></div>
+        <div class="item"><div><div class="name">Frango, Calabresa e Bacon</div></div><div class="price">R$ 32,00</div></div>
+        <div class="item"><div><div class="name">Strogonoff de Frango (750ml)</div></div><div class="price">R$ 44,00</div></div>
+      </article>
+
+      <!-- Caldos -->
+      <article class="card" id="caldos">
+        <h3>🥣 Caldos</h3>
+        <div class="item"><div><div class="name">Caldo de Frango (250ml)</div></div><div class="price">R$ 15,90</div></div>
+        <div class="item"><div><div class="name">Caldo de Frango (500ml)</div></div><div class="price">R$ 22,00</div></div>
+        <div class="item"><div><div class="name">Caldo à Mineira (250ml)</div><div class="desc">Frango desfiado, calabresa e bacon</div></div><div class="price">R$ 15,90</div></div>
+        <div class="item"><div><div class="name">Caldo à Mineira (500ml)</div><div class="desc">Frango desfiado, calabresa e bacon</div></div><div class="price">R$ 22,00</div></div>
+        <div class="item"><div><div class="name">Caldo de Feijão à Mineira (250ml)</div></div><div class="price">R$ 15,90</div></div>
+        <div class="item"><div><div class="name">Caldo de Feijão à Mineira (500ml)</div></div><div class="price">R$ 22,00</div></div>
+        <div class="item"><div><div class="name">Caldo Misto (500ml)</div><div class="desc">Frango, calabresa, bacon e feijão</div></div><div class="price">R$ 22,00</div></div>
+        <div class="item"><div><div class="name">Caldo de Couve, Calabresa e Bacon (250ml)</div></div><div class="price">R$ 15,90</div></div>
+        <div class="item"><div><div class="name">Caldo de Couve, Calabresa e Bacon (500ml)</div></div><div class="price">R$ 22,00</div></div>
+      </article>
+
+      <!-- Massas -->
+      <article class="card" id="massas">
+        <h3>🍝 Massas</h3>
+        <div class="item"><div><div class="name">Macarrão à Bolonhesa e 4 Queijos (750ml)</div></div><div class="price">R$ 41,00</div></div>
+        <div class="item"><div><div class="name">Macarrão à Bolonhesa e 4 Queijos (500ml)</div></div><div class="price">R$ 32,00</div></div>
+        <div class="item"><div><div class="name">Macarrão com Bacon, Brócolis e Mussarela (500ml)</div></div><div class="price">R$ 32,00</div></div>
+        <div class="item"><div><div class="name">Macarrão com Bacon, Brócolis e Mussarela (750ml)</div></div><div class="price">R$ 41,00</div></div>
+        <div class="item"><div><div class="name">Macarrão ao Molho Branco Gourmet e Bacon (500ml)</div></div><div class="price">R$ 34,00</div></div>
+        <div class="item"><div><div class="name">Macarrão ao Molho Branco Gourmet e Bacon (750ml)</div></div><div class="price">R$ 41,00</div></div>
+      </article>
+
+      <!-- Nhoque & Bebidas -->
+      <article class="card" id="nhoque">
+        <h3>🍠 Nhoque</h3>
+        <div class="item"><div><div class="name">Nhoque à Parmegiana e 4 Queijos (500ml)</div></div><div class="price">R$ 32,00</div></div>
+      </article>
+
+      <article class="card" id="bebidas">
+        <h3>🥤 Bebidas</h3>
+        <div class="item"><div><div class="name">Refrigerante Coca‑Cola Zero (Lata 350ml)</div></div><div class="price">R$ 6,80</div></div>
+      </article>
+
+      <!-- Combos -->
+      <article class="card" id="combos">
+        <h3>👨‍👩‍👧 Combos</h3>
+        <div class="item"><div><div class="name">Família Mineira</div><div class="desc">2 batatas de strogonoff (500ml) + 1 macarrão bolonhesa 4 queijos (500ml)</div></div><div class="price">R$ 86,40</div></div>
+      </article>
+    </main>
+
+    <footer>
+      <div class="credit">© Sabores de Minas — Teófilo Otoni/MG</div>
+      <div><a class="small" href="#">Política de preços: itens e valores podem mudar sem aviso.</a></div>
+    </footer>
+  </div>
+</body>
+</html>
